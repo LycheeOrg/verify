@@ -12,8 +12,6 @@ trait VerifyTrait
 	 * Check the status of the installation and validate.
 	 *
 	 * @param Status $required_status (default to SUPPORTER_EDITION)
-	 *
-	 * @return bool
 	 */
 	public function check(Status $required_status = Status::SUPPORTER_EDITION): bool
 	{
@@ -33,8 +31,6 @@ trait VerifyTrait
 
 	/**
 	 * Returns true if the user is a supporter (or plus registered user).
-	 *
-	 * @return bool
 	 */
 	public function is_supporter(): bool
 	{
@@ -43,8 +39,6 @@ trait VerifyTrait
 
 	/**
 	 * Return true of the user is a plus registered user.
-	 *
-	 * @return bool
 	 */
 	public function is_pro(): bool
 	{
@@ -53,8 +47,6 @@ trait VerifyTrait
 
 	/**
 	 * Return true if the user is a signature user.
-	 *
-	 * @return bool
 	 */
 	public function is_signature(): bool
 	{

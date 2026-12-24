@@ -24,7 +24,7 @@ class Verify implements VerifyInterface
 	private ValidateSupporter $validateSupporter;
 	private ValidatePro $validatePro;
 
-	private ?Status $status;
+	private ?Status $status = null;
 
 	private bool $initialized = false;
 
@@ -44,11 +44,6 @@ class Verify implements VerifyInterface
 	/**
 	 * To avoid crashing when the database does not exists we
 	 * add some safeties.
-	 *
-	 * @param string|null $config_email
-	 * @param string|null $license_key
-	 *
-	 * @return bool
 	 */
 	private function init(
 		#[\SensitiveParameter] ?string $config_email = null,
@@ -92,8 +87,6 @@ class Verify implements VerifyInterface
 
 	/**
 	 * Private resolver for status.
-	 *
-	 * @return Status
 	 */
 	private function resolve_status(): Status
 	{
@@ -116,8 +109,6 @@ class Verify implements VerifyInterface
 
 	/**
 	 * Reset the cached status.
-	 *
-	 * @return void
 	 */
 	public function reset_status(): void
 	{
@@ -127,8 +118,6 @@ class Verify implements VerifyInterface
 
 	/**
 	 * Validate installation.
-	 *
-	 * @return bool
 	 */
 	public function validate(): bool
 	{
@@ -161,8 +150,6 @@ class Verify implements VerifyInterface
 	 *
 	 * @param Status $required_status (default to SUPPORTER_EDITION)
 	 *
-	 * @return void
-	 *
 	 * @throws SupporterOnlyOperationException
 	 */
 	public function authorize(Status $required_status = Status::SUPPORTER_EDITION): void
@@ -179,7 +166,6 @@ class Verify implements VerifyInterface
 	 *
 	 * @param T|\Closure(): T $valIfTrue       what happens or Value if we features are enabled
 	 * @param T|\Closure(): T $valIfFalse      what happens or Value if we features are disabled
-	 * @param Status          $required_status
 	 *
 	 * @return T
 	 */

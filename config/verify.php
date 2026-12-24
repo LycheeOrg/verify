@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 use LycheeVerify\Http\Middleware\VerifyProStatus;
 use LycheeVerify\Http\Middleware\VerifySupporterStatus;
 use LycheeVerify\Validators\ValidatePro;
@@ -14,13 +16,13 @@ return [
 	'keygen_url' => env('KEYGEN_URL', 'https://keygen.lycheeorg.dev/api'),
 
 	'validation' => [
-		ValidateSupporter::class => 'bcd0281afd7a8c4e19be3ea3a16860f4fe81556b',
-		ValidatePro::class => '26e178bcb4264101281ff4adb51d05a821b021f6',
+		ValidateSupporter::class => '59ba038cd06fafb6bc1125baee96fe6ae2abfed8',
+		ValidatePro::class => 'c8018dde3a346bb5143dcfe260e1b3a23d93624c',
 		ValidateSignature::class => '8c1c664c1ed9a98452f5af10b1a2a69c03b81d66',
-		Verify::class => '4ae4a13beb075b695536d91478f8e55f5226e51a',
-		VerifySupporterStatus::class => '6358c45ed0414c1e2697e0881238659fa6221bed',
-		VerifyProStatus::class => '212e6ada794587ee8e2b81cf76e243d134a7e823',
-		VerifyServiceProvider::class => '923b63b15d25e69b95ed1d5ec1c82ba57f1a7d74',
-		VerifyTrait::class => 'aa1536689e09b43ed762a99a80fa04502cfe0d68',
+		Verify::class => '9ba0ae1640ae099c7dea7b12f9d45971d8ac111e',
+		VerifySupporterStatus::class => 'e322ebdb6e0c5b10e4362123fe1576185a63a2a9',
+		VerifyProStatus::class => '82952b3734db09bbe96599dcbea525b2ef982912',
+		VerifyServiceProvider::class => 'def17de87c4b44fcbe512a8ff384befb683d186f',
+		VerifyTrait::class => 'e9bb29b199e67bb98008037c896cfbe3d37b7cd6',
 	],
 ];

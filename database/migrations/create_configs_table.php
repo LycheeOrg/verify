@@ -13,7 +13,7 @@ return new class extends Migration {
 			// Nothing to do. Bye.
 			return;
 		}
-		Schema::create(self::TABLE_NAME, function (Blueprint $table) {
+		Schema::create(self::TABLE_NAME, function (Blueprint $table): void {
 			$table->increments('id');
 			$table->string('key', 50);
 			$table->string('value', 200)->nullable();
