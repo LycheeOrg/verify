@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 namespace LycheeVerify\Exceptions;
 
 use LycheeVerify\Contract\Status;
@@ -16,6 +18,6 @@ final class SupporterOnlyOperationException extends BaseVerifyException
 			Status::PRO_EDITION => 'pro users',
 			default => 'supporters',
 		};
-		parent::__construct(402, sprintf('This operation is reserved to the %s of LycheeOrg.', $users), null);
+		parent::__construct(402, sprintf('This operation is reserved to the %s of LycheeOrg.', $users));
 	}
 }

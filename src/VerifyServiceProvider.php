@@ -1,7 +1,10 @@
 <?php
 
+declare(strict_types=1);
+
 namespace LycheeVerify;
 
+use Illuminate\Contracts\Container\BindingResolutionException;
 use Illuminate\Support\ServiceProvider;
 use LycheeVerify\Console\Commands\CheckKeyCommand;
 
@@ -12,16 +15,14 @@ class VerifyServiceProvider extends ServiceProvider
 	/**
 	 * Register the service provider.
 	 *
-	 * @return void
-	 *
-	 * @throws \Illuminate\Contracts\Container\BindingResolutionException
+	 * @throws BindingResolutionException
 	 */
-	public function register()
+	public function register(): void
 	{
 		$this->mergeConfigFrom(self::CONFIG, 'verify');
 
-		$this->app->bind('verify', function () {
-			return new \LycheeVerify\Verify(); // Replace with your actual instantiation logic.
+		$this->app->bind('verify', function (): Verify {
+			return new Verify(); // Replace with your actual instantiation logic.
 		});
 	}
 

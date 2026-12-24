@@ -14,7 +14,7 @@ class ValidateSupporter implements ValidatorInterface
 
 	public function __construct(#[\SensitiveParameter] ?string $hash = null)
 	{
-		$this->hash = $hash ?? 'a1d156bc04660d6e34c248e9efc8619fefbe163f691559c7ecc02d695463d100';
+		$this->hash = $hash ?? '22d43211b82905f659096cd219e2d6cdae7570560c653df5b42b149404d81d85';
 	}
 
 	/**

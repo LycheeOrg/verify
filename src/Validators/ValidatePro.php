@@ -14,7 +14,7 @@ class ValidatePro implements ValidatorInterface
 
 	public function __construct(#[\SensitiveParameter] ?string $hash = null)
 	{
-		$this->hash = $hash ?? '2a8223d64f471a9ff5cd5b3afcd9f7e9bd30917d77e186ab211ff9bb76949580';
+		$this->hash = $hash ?? '315dcb6ac978ab3b2250790ada2be68473203ae9d64f103014a66b380f26913c';
 	}
 
 	/**
